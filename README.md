@@ -7,4 +7,4 @@ Samsung USB-C 번들 이어폰(BES FM 튜너 내장형)을 비루팅 Android 기
 
 ## License
 - **Source Code:** MIT License (또는 선택한 라이선스)
-- **Broadcast Frequency Data (`assets/coverage.bin`):** 나무위키 「라디오 주파수」 문서를 기반으로 가공되었으며, 해당 데이터에는 [CC BY-NC-SA 2.0 KR](https://creativecommons.org/licenses/by-nc-sa/2.0/kr/)이 적용됩니다.
+- **Broadcast Frequency Data (`assets/coverage.bin`):** 나무위키 [「라디오 주파수/대한민국」](https://namu.wiki/w/%EB%9D%BC%EB%94%94%EC%98%A4%20%EC%A3%BC%ED%8C%8C%EC%88%98/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD) 문서를 기반으로 가공되었으며, 해당 데이터에는 [CC BY-NC-SA 2.0 KR](https://creativecommons.org/licenses/by-nc-sa/2.0/kr/)이 적용됩니다.
